@@ -1,2 +1,3 @@
-# codename_teeceedee
+# teeceedeeVN
 My very fist very own VN written using WinForms! Enjoy it, i suppose...
+ 
